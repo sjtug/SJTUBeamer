@@ -1,0 +1,11 @@
+{
+  "name": "SJTUBeamer",
+  "image": "ghcr.io/xu-cheng/texlive-full:latest",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "James-Yu.latex-workshop"
+      ]
+    }
+  }
+}
